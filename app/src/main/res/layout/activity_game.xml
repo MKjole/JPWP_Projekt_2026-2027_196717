@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <!-- Top Stats Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="@drawable/bg_card_border"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/textViewBudget"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Budżet: 5000$"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#757575"
+            android:gravity="start" />
+
+        <TextView
+            android:id="@+id/textViewCO2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="CO2: 10/100%"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/textViewHappiness"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Radość: 80%"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+    <!-- City Info Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="@drawable/bg_card_border"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/textViewCityHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MIASTO GDAŃSK (DZIEŃ 1)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/textViewPowerDemand"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pobór prądu: 30 MW"
+                android:textSize="14sp"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/textViewCleanliness"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.2"
+                android:text="Czystość: CO2 &lt; 100% (+1% Radość)"
+                android:textSize="13sp"
+                android:textColor="#2E7D32"
+                android:gravity="end" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textViewCurrentProduction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obecna produkcja: 15 MW"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/textViewPowerReserve"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rezerwa prądu: -15 MW (-3% Radość, +0$)"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F" />
+
+    </LinearLayout>
+
+    <!-- Status & Events Box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_card_border"
+        android:layout_marginBottom="8dp">
+
+        <!-- Status area -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.2"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:background="#000000">
+
+            <TextView
+                android:id="@+id/textViewStatusTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="STATUS: Stabilny."
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/textViewStatusDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mieszkańcy są zadowoleni z czystego powietrza."
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="2dp" />
+
+        </LinearLayout>
+
+        <!-- Divider line -->
+        <View
+            android:layout_width="2dp"
+            android:layout_height="match_parent"
+            android:background="#000000" />
+
+        <!-- Events area -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:gravity="center_vertical"
+            android:background="#B0BEC5">
+
+            <TextView
+                android:id="@+id/textViewEventTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Wydarzenia:"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/textViewEventDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Brak wydarzeń"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#D32F2F"
+                android:layout_marginTop="2dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Shop Area ("Sklep") - 2 Rows -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="6dp"
+        android:background="@drawable/bg_card_gray"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/shop"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/containerShopPlants"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="2dp" />
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Bottom Controls Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonPause"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="@string/pause_save"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:background="@drawable/bg_button_white"
+            android:layout_marginEnd="8dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonNextDay"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1.3"
+            android:text="@string/next_day"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#0088CC"
+            android:background="@drawable/bg_button_white" />
+
+    </LinearLayout>
+
+</LinearLayout>

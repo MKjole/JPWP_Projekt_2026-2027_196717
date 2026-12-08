@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">JPWP_Projekt_2026-2027_196717</string>
+    <string name="app_name">Greenout</string>
+    <string name="game_title">Greenout</string>
+    <string name="game_subtitle">Ekologiczny Symulator Ekonomiczny</string>
+    <string name="start_game">Nowa gra</string>
+    <string name="load_game">Wczytaj grę</string>
+    <string name="game_rules">Zasady gry</string>
+    <string name="exit_game">Wyjście</string>
+    <string name="rules_title">Zasady gry</string>
+    <string name="rules_text">Jesteś zarządcą Gdańska. Twoim celem jest osiągnięcie 100% radości mieszkańców. Jeśli radość spadnie do 0% - koniec gry. Na zadowolenie wpływają dwa parametry: pobór prądu i emisja CO2. Kup elektrownie, zarządzaj nimi i monitoruj poziom CO2. Początkowo otrzymujesz budżet w wysokości 5000$. Aby zarobić dodatkowe pieniądze, wytwarzaj nadwyżki energii. Powodzenia.</string>
+    <string name="start_day_1">START DZIEŃ 1</string>
+    <string name="next_day">Następny dzień ---></string>
+    <string name="pause_save">Pause / Zapisz</string>
+    <string name="shop">Sklep</string>
+    <string name="state_on">Włączony</string>
+    <string name="state_off">Wyłączony</string>
+    <string name="state_buy">Kupić</string>
+    <string name="state_sold">SPRZEDANY</string>
 </resources>

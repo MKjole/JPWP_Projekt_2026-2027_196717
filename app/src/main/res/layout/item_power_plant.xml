@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:padding="6dp"
+    android:layout_margin="3dp"
+    android:background="@drawable/bg_card_border">
+
+    <TextView
+        android:id="@+id/textViewPlantName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elektrownia"
+        android:textSize="13sp"
+        android:textStyle="bold|italic"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/textViewPlantCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Koszt: 3000 $"
+        android:textSize="11sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/textViewPlantEnergy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Energia: +50 MW"
+        android:textSize="11sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/textViewPlantEmissions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Emisje: 30% CO2"
+        android:textSize="11sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="6dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonPlantAction"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:text="Włączony"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="@drawable/bg_button_on" />
+
+</LinearLayout>

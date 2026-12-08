@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Top Stats Bar -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="@drawable/bg_card_border"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/textViewResultBudget"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Budżet: 3000$"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#757575"
+            android:gravity="start" />
+
+        <TextView
+            android:id="@+id/textViewResultCO2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="CO2: 60/100%"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/textViewResultHappiness"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Radość: 78%"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+    <!-- Center Card -->
+    <LinearLayout
+        android:id="@+id/centerCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/bg_card_border">
+
+        <TextView
+            android:id="@+id/textViewEndDayTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KONIEC DZIEŃ 4"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/textViewIncome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dochód: +0$"
+            android:textSize="18sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewCO2Change"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CO2: +50%"
+            android:textSize="18sp"
+            android:textColor="#E65100"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewHappinessChange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Radość: -2%"
+            android:textSize="18sp"
+            android:textColor="#D32F2F"
+            android:layout_marginBottom="28dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonStartNextDay"
+            android:layout_width="200dp"
+            android:layout_height="56dp"
+            android:text="START DZIEŃ 5"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0088CC"
+            android:background="@drawable/bg_button_white" />
+
+    </LinearLayout>
+
+    <!-- Bottom City Skyline -->
+    <ImageView
+        android:id="@+id/imageViewSkyline"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/ic_city_skyline"
+        android:contentDescription="City Skyline" />
+
+</RelativeLayout>
